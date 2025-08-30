@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flowers Store web</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body class="noto-serif-font">
+    <header>
+      <!-- Navigation bar -->
+      <nav class="nav-bar display-flex">
+        <figure>
+          <img class="logo-images" src="./assets/logo.png" alt="" />
+        </figure>
+        <ul class="nav-items display-flex">
+          <li>
+            <a href=""><span class="home-nav">Home</span></a>
+          </li>
+          <li>
+            <a href=""><span class="nav-item">Shop</span></a>
+          </li>
+          <li>
+            <a href=""><span class="nav-item">About us</span></a>
+          </li>
+          <li>
+            <a class="cart-icon" href=""
+              ><i class="fa-solid fa-cart-shopping"></i> Cart ($56)</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+     <main>
+      <!-- banner section -->
+      <section class="banner_container container display-flex">
+        <div class="banner_left">
+          <h2 class="banner_left_title">
+            ALWAYS
+            <span class="color-title"
+              >FRESH <br />
+              FLOWERS</span
+            >
+          </h2>
+          <p class="section-description">
+            Indulge your senses with the beauty and fragrance of our fresh
+            flower shop. From classic roses to exotic blooms, we offer a wide
+            variety of fresh flowers that are perfect for any occasion.
+          </p>
+        </div>
+        <div class="banner_right">
+          <img
+            class="fresh-flower-images"
+            src="./assets/hero-flower.png"
+            alt=""
+          />
+        </div>
+      </section>
+
+      <!-- Our Plants -->
+      <section class="our_plants container">
+        <h2 class="plant-title section-title">
+          <span class="color-title">Our</span> Plants
+        </h2>
+        <p class="plant-description section-description">
+          Indulge your senses with the beauty and fragrance of our fresh flower
+          shop. From classic roses to exotic blooms, we offer a wide variety of
+          fresh.
+        </p>
+
+        <!-- card section -->
+        <div class="card_container inter-font">
+          <div class="card_prent">
+            <img
+              class="plant-images"
+              src="./assets/sample-flower-image.png"
+              alt=""
+            />
+            <div class="card-title">
+              <h5 class="plant-name">Lily Blossom</h5>
+              <span>20 USD</span>
+            </div>
+            <br />
+            <a href=""><button onclick="addToCart()" class="btn-style">ADD TO CART</button></a>
+          </div>
+          <div class="card_prent">
+            <img
+              class="plant-images"
+              src="./assets/sample-flower-image.png"
+              alt=""
+            />
+            <div class="card-title">
+              <h5 class="plant-name">Lily Blossom</h5>
+              <span>20 USD</span>
+            </div>
+            <br />
+            <a href=""><button onclick="addToCart()" class="btn-style">ADD TO CART</button></a>
+          </div>
+          <div class="card_prent">
+            <img
+              class="plant-images"
+              src="./assets/sample-flower-image.png"
+              alt=""
+            />
+            <div class="card-title">
+              <h5 class="plant-name">Lily Blossom</h5>
+              <span>20 USD</span>
+            </div>
+            <br />
+            <a href=""><button onclick="addToCart()" class="btn-style">ADD TO CART</button></a>
+          </div>
+          <div class="card_prent">
+            <img
+              class="plant-images"
+              src="./assets/sample-flower-image.png"
+              alt=""
+            />
+            <div class="card-title">
+              <h5 class="plant-name">Lily Blossom</h5>
+              <span>20 USD</span>
+            </div>
+            <br />
+            <a href=""><button onclick="addToCart()" class="btn-style">ADD TO CART</button></a>
+          </div>
+          <div class="card_prent">
+            <img
+              class="plant-images"
+              src="./assets/sample-flower-image.png"
+              alt=""
+            />
+            <div class="card-title">
+              <h5 class="plant-name">Lily Blossom</h5>
+              <span>20 USD</span>
+            </div>
+            <br />
+            <a href=""><button onclick="addToCart()" class="btn-style">ADD TO CART</button></a>
+          </div>
+          <div class="card_prent">
+            <img
+              class="plant-images"
+              src="./assets/sample-flower-image.png"
+              alt=""
+            />
+            <div class="card-title">
+              <h5 class="plant-name">Lily Blossom</h5>
+              <span>20 USD</span>
+            </div>
+            <br />
+            <a href=""><button onclick="addToCart()" class="btn-style">ADD TO CART</button></a>
+          </div>
+          <div class="card_prent">
+            <img
+              class="plant-images"
+              src="./assets/sample-flower-image.png"
+              alt=""
+            />
+            <div class="card-title">
+              <h5 class="plant-name">Lily Blossom</h5>
+              <span>20 USD</span>
+            </div>
+            <br />
+            <a href=""><button onclick="addToCart()" class="btn-style">ADD TO CART</button></a>
+          </div>
+          <div class="card_prent">
+            <img
+              class="plant-images"
+              src="./assets/sample-flower-image.png"
+              alt=""
+            />
+            <div class="card-title">
+              <h5 class="plant-name">Lily Blossom</h5>
+              <span>20 USD</span>
+            </div>
+            <br />
+            <a href=""><button onclick="addToCart()" class="btn-style">ADD TO CART</button></a>
+          </div>
+          
+        </div>
+      </section>
+
+
+      <!-- flowers store -->
+      <section class="flowers_container container display-flex">
+        <div class="left-lover">
+          <img
+            class="nature-love-images"
+            src="./assets/flower-store.png"
+            alt=""
+          />
+          <img id="trusted-badge" class="badge1" src="./assets/trusted-badge.png" alt="" />
+        </div>
+        <div class="right-lover">
+          <h2 class="flowers_right section-title">
+            Flower & Plants Lover
+          </h2>
+          <ul class="list-items section-description">
+            <li>
+              Indulge your senses with the beauty and fragrance of our fresh
+              flower shop. From classic roses to exotic blooms, we offer a wide
+              variety of fresh.
+            </li>
+            <li>
+              Indulge your senses with the beauty and fragrance of our fresh
+              flower shop. From classic roses to exotic blooms, we offer a wide
+              variety of fresh.
+            </li>
+            <li>
+              Indulge your senses with the beauty and fragrance of our fresh
+              flower shop. From classic roses to exotic blooms, we offer a wide
+              variety of fresh.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Latest Deals -->
+      <section class="latest-deals container">
+        <div class="deals-container">
+          <h2 class="desls-title section-title">
+          <span class="color-title">Latest</span> Deals
+        </h2>
+        <p class="section-description">
+          Indulge your senses with the beauty and fragrance of our fresh flower
+          shop. <br />
+          From classic roses to exotic blooms, we offer a wide variety of fresh.
+        </p>
+        </div>
+
+        <div class="collage-container">
+         <div class="left-images">
+            <div class="flower-bg-1">
+              <h3>60% Off | Bloom Plant</h3>
+              <a href="">Shop Now</a>
+            </div>
+
+            <div class="flower-bg-2">
+              <h3>30% Off | Ana Plant</h3>
+              <a href="">Shop Now</a>
+            </div>
+          </div>
+
+          <div class="right-images">
+            <div class="flower-bg-3">
+            <h3>25% Off | Zabo Plant</h3>
+            <a href="">Shop Now</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Join the colorful Bunch -->
+      <section class="colorful-bunch">
+        <div class="colorful-container">
+          <h2 class="section-title">Join the colorful Bunch</h2>
+          <input type="email" name="" id="" placeholder="Write email" />
+          <a href=""><button class="inter-font">Subscribe</button></a>
+        </div>
+      </section>
+   
+    <footer class="display-flex container">
+      <div>
+        <img src="./assets/logo.png" alt="" />
+        <p class="footer-description">
+          Indulge your senses with the beauty and <br />
+          fragrance of our fresh flower shop.
+        </p>
+      </div>
+      <div>
+        <ul class="footer-items">
+          <li><a href="">Home</a></li>
+          <li><a href="">About Us</a></li>
+          <li><a href="">Blog</a></li>
+          <li><a href="">FAG</a></li>
+          <li><a href="">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <ul class="footer-items">
+          <li><a href="">Features</a></li>
+          <li><a href="">Pricing</a></li>
+          <li><a href="">Privacy Polocy</a></li>
+          <li><a href="">Terms of Service</a></li>
+          <li><a href="">Help Center</a></li>
+        </ul>
+      </div>
+      <div class="social-media">
+        <div>
+          <img src="./assets/icon-linkedin.png" alt="" />
+        </div>
+        <div>
+          <img src="./assets/icon-twitter.png" alt="" />
+        </div>
+        <div>
+          <img src="./assets/icon-facebook.png" alt="" />
+        </div>
+        <div>
+          <img src="./assets/icon-youtube.png" alt="" />
+        </div>
+      </div>
+    </footer>
+<script>
+    function addToCart() {
+      alert("Flower Added to Cart");
+    }
+  </script>
+  </main>
+  </body>
+</html>
